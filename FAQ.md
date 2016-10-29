@@ -22,12 +22,12 @@ UltimaXNA is programmed in C#, using the DotNet and XNA frameworks.
 
 **2.2 What are the requirements to compile UltimaXNA?**
 
-You will need to install Visual Studio C# 2013, the DotNET 4.0 framework, the XNA 4.0 framework, and XNA GameStudio 4.0 to compile UltimaXNA.
+You will need to install Visual Studio C# 2015, the DotNET 4.0 framework, the XNA 4.0 framework, and XNA GameStudio 4.0 for VS2015 to compile UltimaXNA.
 
 **2.3 How long has UltimaXNA been under development?**
 
-Development started May 2009 and continued through August 2009. Development started again in December 2009 and continued through February 2010. Development restarted in February 2015 and continues intermittently.
+Development begun in May 2009 and has proceeded in fits and starts ever since.
 
 **2.4 Will UltimaXNA run on any platform other than Windows?**
 
-UltimaXNA is built with DotNet and XNA, making it exclusively available to Windows users. There are no plans to port UltimaXNA to MonoGame, Linux, the XBox 360, or any other platform. Since the UltimaXNA codebase is open source, you are free to fork the project and port it yourself. If you do so successfully, let us know!
+UltimaXNA is built with DotNet and XNA, making it exclusively available to Windows desktop users. There are no plans to port UltimaXNA to MonoGame, Linux, the XBox, or any other platform. Since the UltimaXNA codebase is open source, you are free to fork the project and port it yourself. If you do so successfully, let us know!
